@@ -1,0 +1,329 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.ludo-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.ludo-board{
+    display: grid;
+
+    grid-template-columns: repeat(5, 100px);
+    grid-template-rows: repeat(6, 100px);
+    grid-template-areas:
+        "red-board red-board green-path green-board green-board"
+        "red-board red-board green-path green-board green-board"
+        "red-path red-path win-zone yellow-path yellow-path"
+        "red-path red-path win-zone yellow-path yellow-path"
+        "blue-board blue-board blue-path yellow-board yellow-board"
+        "blue-board blue-board blue-path yellow-board yellow-board";
+
+    width: 500px;
+    height: 400px;
+    background-color: rgb(49, 156, 156);
+}
+
+.red-board{
+    grid-area: red-board;
+    background-color: red;
+}
+
+.blue-board{
+    grid-area: blue-board;
+    background-color: blue;
+}
+
+.green-board{
+    grid-area: green-board;
+    background-color: green;
+}
+
+.yellow-board{
+    grid-area: yellow-board;
+    background-color: yellow;
+}
+
+.green-path{
+    grid-area: green-path;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(6,1fr);
+}
+
+.blue-path{
+    grid-area: blue-path;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(6,1fr);
+}
+
+.yellow-path{
+    grid-area: yellow-path;
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    grid-template-rows: repeat(3,1fr);
+}
+
+.red-path{
+    grid-area: red-path;
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    grid-template-rows: repeat(3,1fr);
+}
+
+.win-zone{
+    grid-area: win-zone;
+    display: grid;
+    grid-template-rows: repeat(3,1fr);
+    grid-template-columns: repeat(2,1fr);
+}
+
+.g-w-z{
+    grid-row: 1/2;
+    grid-column: 1/3;
+    background-color: green;
+}
+
+.b-w-z{
+    grid-row: 3/4;
+    grid-column: 1/3;
+    background-color: blue;
+}
+
+.y-w-z{
+    grid-row: 2/3;
+    grid-column: 2/3;
+    background-color: yellow;
+}
+
+.r-w-z{
+    grid-row: 2/3;
+    grid-column: 1/2;
+    background-color: red;
+}
+
+.g-p {
+    border: 1px solid black;
+    background-color: white;
+}
+
+.y-p {
+    border: 1px solid black;
+    background-color: white;
+}
+
+.r-p {
+    border: 1px solid black;
+    background-color: white;
+}
+
+.b-p {
+    border: 1px solid black;
+    background-color: white;
+}
+
+.w{
+    border: 1px solid black;
+}
+
+.r-s{
+    border: 1px solid black;
+    margin-top: 60px;
+    width: 60%;
+    margin-left: 50px;
+    height: 90px;
+    border-radius: 15px;
+    background-color: white;
+    padding: 12px;
+}
+
+.b-s{
+    border: 1px solid black;
+    margin-top: 60px;
+    width: 60%;
+    margin-left: 50px;
+    height: 90px;
+    border-radius: 15px;
+    background-color: white;
+    padding: 12px;
+}
+
+.g-s{
+    border: 1px solid black;
+    margin-top: 60px;
+    width: 60%;
+    margin-left: 50px;
+    height: 90px;
+    border-radius: 15px;
+    background-color: white;
+    padding: 12px;
+}
+
+.y-s{
+    border: 1px solid black;
+    margin-top: 60px;
+    width: 60%;
+    margin-left: 50px;
+    height: 90px;
+    border-radius: 15px;
+    background-color: white;
+    padding: 12px;
+}
+
+#r-c-1{
+    cursor: pointer;
+}
+
+#r-c-2{
+
+    cursor: pointer;
+}
+
+#r-c-3{
+
+    cursor: pointer;
+}
+
+#r-c-4{
+
+    cursor: pointer;
+} 
+
+
+#y-c-1{
+
+    cursor: pointer;
+}
+
+#y-c-2{
+
+    cursor: pointer;
+}
+
+#y-c-3{
+
+    cursor: pointer;
+}
+
+#y-c-4{
+
+    cursor: pointer;
+} 
+
+#g-c-1{
+
+    cursor: pointer; 
+}
+
+#g-c-2{
+    cursor: pointer;
+}
+
+#g-c-3{
+
+    cursor: pointer; 
+}
+
+#g-c-4{
+
+    cursor: pointer; 
+} 
+
+#b-c-1{
+
+    cursor: pointer; 
+}
+
+#b-c-2{
+
+    cursor: pointer;
+}
+
+.b-c-3{
+
+    cursor: pointer; 
+}
+
+#b-c-4{
+
+    cursor: pointer; 
+} 
+
+
+.user-response-container{
+    width: 200px;
+    height: 150px;
+    background-color: aqua;
+    margin-left: 30px;
+}
+
+#player-turn{
+    width: 150px;
+    background-color: white;
+    margin-top: 10px;
+    margin-left: 24px;
+    height: 40px;
+}
+
+#dice-result{
+    width: 90px;
+    background-color: white;
+    height: 30px;
+    margin-top: 15px;
+    margin-left: 23px;
+}
+
+#dicebtn{
+    padding: 10px;
+    border-radius: 12px;
+    cursor: pointer;
+    background-color: #ffcc00;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.white{
+    background-color: white;
+}
+
+#r-c-1{
+    display: inline-block;
+}
+
+.row1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 5px;
+}
+
+.row2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 5px;
+}
+
+.sq{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1px;
+    overflow: hidden;
+}
+
+.sq .r,
+.sq .g,
+.sq .b,
+.sq .y{
+    font-size: 14px;
+    line-height: 1;
+    flex-shrink: 0;
+}
